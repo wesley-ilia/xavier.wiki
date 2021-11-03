@@ -1,4 +1,4 @@
-Aqui iremos apresentar a arquitetura de dados do Xaview.
+Aqui iremos apresentar a arquitetura de dados do Xavier.
 
 A proposta inicial está descrita na figura abaixo.
 É uma visão ampla que poderá ser alterada com o tempo durante o refinamento das atividades do projeto.
